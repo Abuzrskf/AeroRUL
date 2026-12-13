@@ -1,0 +1,18 @@
+{
+    "training_rows": 20631,
+    "testing_rows": 13096,
+    "training_engines": 100,
+    "testing_engines": 100,
+    "constant_columns": [
+        "setting_3",
+        "sensor_1",
+        "sensor_5",
+        "sensor_10",
+        "sensor_16",
+        "sensor_18",
+        "sensor_19"
+    ],
+    "average_lifespan": 206.31,
+    "minimum_lifespan": 128,
+    "maximum_lifespan": 362
+}

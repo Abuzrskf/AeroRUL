@@ -1,0 +1,12 @@
+{
+    "model_name": "Gradient_Boosting",
+    "selection_metric": "RMSE",
+    "feature_count": 106,
+    "validation_engines": 20,
+    "validation_protocol": "one endpoint per engine",
+    "validation_seed": 42,
+    "MAE": 15.117935128587558,
+    "RMSE": 19.87502646024392,
+    "R2": 0.7056200521698269,
+    "NASA_Score": 235.59577897146585
+}

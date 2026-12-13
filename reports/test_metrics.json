@@ -1,0 +1,15 @@
+{
+    "model": "Gradient_Boosting",
+    "test_engines": 100,
+    "MAE": 19.747037851925505,
+    "RMSE": 27.714237686428707,
+    "R2": 0.5552188940381686,
+    "NASA_Score": 81380.08034079662,
+    "Within_10_Cycles_Percent": 41.0,
+    "Within_20_Cycles_Percent": 61.0,
+    "Mean_Prediction_Error": 10.80794314942552,
+    "Overpredicted_Engines": 64,
+    "Underpredicted_Engines": 36,
+    "Inference_Time_ms": 57.129799999529496,
+    "Inference_Per_Engine_ms": 0.571297999995295
+}

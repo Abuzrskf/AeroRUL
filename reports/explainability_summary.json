@@ -1,0 +1,8 @@
+{
+    "mean_bias": 10.80794314942552,
+    "maximum_overprediction": 112.39295726689679,
+    "maximum_underprediction": -54.72686138882995,
+    "overprediction_percent": 64.0,
+    "top_predictive_feature": "cycle",
+    "top_5_penalty_contribution_percent": 98.33775233122097
+}
